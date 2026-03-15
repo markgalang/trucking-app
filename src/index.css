@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --color-bg: 241 245 249;
+  --color-surface: 255 255 255;
+  --color-surface-alt: 226 232 240;
+  --color-border: 203 213 225;
+  --color-text: 15 23 42;
+  --color-muted: 100 116 139;
+  --color-accent: 14 116 144;
+  --color-accent-soft: 224 242 254;
+  --color-alert: 220 38 38;
+  --color-success: 22 163 74;
+  --color-warning: 234 88 12;
+}
+
+.dark {
+  color-scheme: dark;
+  --color-bg: 2 6 23;
+  --color-surface: 15 23 42;
+  --color-surface-alt: 30 41 59;
+  --color-border: 51 65 85;
+  --color-text: 226 232 240;
+  --color-muted: 148 163 184;
+  --color-accent: 56 189 248;
+  --color-accent-soft: 12 74 110;
+  --color-alert: 248 113 113;
+  --color-success: 74 222 128;
+  --color-warning: 251 146 60;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  @apply bg-bg font-sans text-text antialiased;
+  margin: 0;
+  background-image:
+    linear-gradient(rgba(148, 163, 184, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(148, 163, 184, 0.06) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+::selection {
+  background: rgba(14, 116, 144, 0.2);
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(100, 116, 139, 0.4);
+  border-radius: 999px;
+}
